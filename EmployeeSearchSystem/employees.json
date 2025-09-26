@@ -1,0 +1,20 @@
+[
+  {
+    "id": "101",
+    "name": "Virsen Tikaeet",
+    "department": "Security Operations",
+    "email": "virsen.t@company.com"
+  },
+  {
+    "id": "102",
+    "name": "Ayesha Khan",
+    "department": "IT Support",
+    "email": "ayesha.k@company.com"
+  },
+  {
+    "id": "103",
+    "name": "Ravi Deshmukh",
+    "department": "HR",
+    "email": "ravi.d@company.com"
+  }
+]
